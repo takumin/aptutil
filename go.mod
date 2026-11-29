@@ -5,7 +5,7 @@ require (
 	github.com/cybozu-go/log v1.7.0
 	github.com/cybozu-go/well v1.11.2
 	github.com/pkg/errors v0.9.1
-	github.com/ulikunitz/xz v0.5.17
+	github.com/ulikunitz/xz v0.5.18
 	golang.org/x/sys v0.50.0
 )
 
